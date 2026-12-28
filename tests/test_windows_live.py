@@ -13,8 +13,8 @@ from PIL import Image
 
 
 def run_cli(*args: str) -> dict:
-    cmd = [sys.executable, "-m", "win_gui_cli.cli", *args]
-    res = subprocess.run(cmd, capture_output=True, text=True, timeout=30)
+    cmd = [sys.executable, "-m", "win_gui_cli", *args]
+    res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", timeout=30)
     if res.returncode != 0:
         raise AssertionError(
             f"win-gui {args} failed (rc={res.returncode}): stderr={res.stderr} stdout={res.stdout}"
