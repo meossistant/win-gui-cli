@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "win-gui-cli"
+version = "0.1.0"
+description = "Zero-admin Windows desktop automation CLI and Agent Skill (screenshots with coordinate grids, mouse/keyboard/Unicode input, window management, and UI Automation tree inspection)."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Meossistant" }
+]
+keywords = [
+    "windows",
+    "gui",
+    "automation",
+    "cli",
+    "desktop",
+    "screenshot",
+    "uiautomation",
+    "agent-skill",
+    "no-admin",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "Pillow>=10.0.0",
+    "numpy>=1.24.0",
+    "mss>=9.0.1",
+    "comtypes>=1.4.0; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "build>=1.2.0",
+]
+
+[project.scripts]
+win-gui = "win_gui_cli.cli:main"
+win-gui-cli = "win_gui_cli.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/meossistant/win-gui-cli"
+Repository = "https://github.com/meossistant/win-gui-cli"
+Issues = "https://github.com/meossistant/win-gui-cli/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+win_gui_cli = ["data/SKILL.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,25 @@
+{
+  "name": "win-gui",
+  "displayName": "Windows GUI Control",
+  "version": "0.1.0",
+  "description": "Zero-admin Windows desktop automation CLI and Agent Skill for clicking, Unicode typing, hotkeys, window management, coordinate-grid screenshots, and Windows UI Automation inspection.",
+  "author": {
+    "name": "Meossistant"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "windows",
+    "gui",
+    "desktop",
+    "automation",
+    "screenshot",
+    "uiautomation",
+    "no-admin",
+    "cli"
+  ],
+  "suggestedPrompts": [
+    "Take a Windows screenshot with a coordinate grid and list open windows",
+    "Inspect the UI Automation tree of an open Windows app and click a button",
+    "Launch Notepad, type Unicode text into it, and verify the screen updated"
+  ]
+}
